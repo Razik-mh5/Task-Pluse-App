@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">TaskPulse</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_add_task">Add task</string>
+    <string name="search_tasks_hint">Search tasks…</string>
+    <string name="sort_label">Sort</string>
+    <string name="sort_due_date">Due Date</string>
+    <string name="sort_priority">Priority (High to Low)</string>
+    <string name="sort_title">Title (A–Z)</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_completed">Completed</string>
+    <string name="filter_high_priority">High Priority</string>
+    <string name="snackbar_task_deleted">Task deleted</string>
+    <string name="snackbar_undo">Undo</string>
+    <string name="empty_tasks_title">Nothing on your plate</string>
+    <string name="empty_tasks_subtitle">Tap + to capture a task or clear active filters to review earlier items.</string>
+    <string name="empty_schedule_title">Your horizon is clear</string>
+    <string name="empty_schedule_subtitle">Add due dates to tasks to organize them across Today, Tomorrow, and This Week.</string>
+    <string name="analytics_title">Productivity Pulse</string>
+    <string name="timeframe_7_days">7 Days</string>
+    <string name="timeframe_30_days">30 Days</string>
+    <string name="timeframe_all_time">All Time</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_dark_mode">Dark Mode</string>
+    <string name="settings_dark_mode_subtitle">Switch between warm linen light and deep moss dark</string>
+    <string name="settings_categories">Categories</string>
+    <string name="settings_add_category">Add Category</string>
+    <string name="settings_data">Workspace Data</string>
+    <string name="settings_clear_completed">Clear Completed Tasks</string>
+</resources>
